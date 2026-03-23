@@ -1,8 +1,8 @@
 # 📺 TV Ad Spend Analyzer
 
-A Python analytics tool that models TV advertising spend across DTC brand verticals — analyzing brand share, streaming vs. linear channel shift, and market concentration over time.
+A Python analytics tool that models TV advertising spend across DTC brand verticals — analyzing brand share, streaming vs. linear channel shift, and market concentration over time
 
-Built to explore the kind of data and measurement questions that matter in modern TV advertising platforms.
+Built to explore the kind of data and measurement questions that matter in modern TV advertising platforms
 
 ---
 
