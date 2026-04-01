@@ -1,0 +1,801 @@
+brand,vertical,quarter,channel,spend_m,roas
+Cartly,eCommerce,Q1 2023,Meta,1.5508,4.1
+Cartly,eCommerce,Q1 2023,TikTok,0.8864,3.32
+Cartly,eCommerce,Q1 2023,YouTube,0.7345,4.76
+Cartly,eCommerce,Q1 2023,CTV,0.5724,2.33
+Velora,eCommerce,Q1 2023,Meta,0.9653,3.89
+Velora,eCommerce,Q1 2023,TikTok,0.589,3.62
+Velora,eCommerce,Q1 2023,YouTube,0.5111,4.59
+Velora,eCommerce,Q1 2023,CTV,0.3687,2.4
+Bundlr,eCommerce,Q1 2023,Meta,1.8936,3.56
+Bundlr,eCommerce,Q1 2023,TikTok,1.1338,2.99
+Bundlr,eCommerce,Q1 2023,YouTube,0.8672,4.51
+Bundlr,eCommerce,Q1 2023,CTV,0.7069,2.4
+Shoppio,eCommerce,Q1 2023,Meta,1.8943,3.81
+Shoppio,eCommerce,Q1 2023,TikTok,1.1534,3.06
+Shoppio,eCommerce,Q1 2023,YouTube,0.9613,4.04
+Shoppio,eCommerce,Q1 2023,CTV,0.7407,2.13
+Patchwork,eCommerce,Q1 2023,Meta,0.7751,4.12
+Patchwork,eCommerce,Q1 2023,TikTok,0.4556,3.19
+Patchwork,eCommerce,Q1 2023,YouTube,0.3798,3.95
+Patchwork,eCommerce,Q1 2023,CTV,0.2661,1.9
+Cartly,eCommerce,Q2 2023,Meta,1.2608,4.08
+Cartly,eCommerce,Q2 2023,TikTok,0.9101,3.37
+Cartly,eCommerce,Q2 2023,YouTube,0.6876,3.99
+Cartly,eCommerce,Q2 2023,CTV,0.4295,2.27
+Velora,eCommerce,Q2 2023,Meta,0.8176,4.13
+Velora,eCommerce,Q2 2023,TikTok,0.5865,3.44
+Velora,eCommerce,Q2 2023,YouTube,0.4514,4.17
+Velora,eCommerce,Q2 2023,CTV,0.2789,2.15
+Bundlr,eCommerce,Q2 2023,Meta,1.4484,4.22
+Bundlr,eCommerce,Q2 2023,TikTok,1.0036,3.04
+Bundlr,eCommerce,Q2 2023,YouTube,0.786,4.16
+Bundlr,eCommerce,Q2 2023,CTV,0.5528,2.22
+Shoppio,eCommerce,Q2 2023,Meta,1.5644,3.8
+Shoppio,eCommerce,Q2 2023,TikTok,1.1343,3.13
+Shoppio,eCommerce,Q2 2023,YouTube,0.7886,3.94
+Shoppio,eCommerce,Q2 2023,CTV,0.5809,2.17
+Patchwork,eCommerce,Q2 2023,Meta,0.5289,3.56
+Patchwork,eCommerce,Q2 2023,TikTok,0.386,3.36
+Patchwork,eCommerce,Q2 2023,YouTube,0.2874,4.16
+Patchwork,eCommerce,Q2 2023,CTV,0.1984,2.11
+Cartly,eCommerce,Q3 2023,Meta,1.0859,4.37
+Cartly,eCommerce,Q3 2023,TikTok,0.977,3.61
+Cartly,eCommerce,Q3 2023,YouTube,0.6781,4.92
+Cartly,eCommerce,Q3 2023,CTV,0.4304,2.33
+Velora,eCommerce,Q3 2023,Meta,0.6923,3.55
+Velora,eCommerce,Q3 2023,TikTok,0.6085,3.4
+Velora,eCommerce,Q3 2023,YouTube,0.4188,4.22
+Velora,eCommerce,Q3 2023,CTV,0.2611,2.04
+Bundlr,eCommerce,Q3 2023,Meta,1.4018,4.14
+Bundlr,eCommerce,Q3 2023,TikTok,1.0794,3.55
+Bundlr,eCommerce,Q3 2023,YouTube,0.8365,4.58
+Bundlr,eCommerce,Q3 2023,CTV,0.4601,2.17
+Shoppio,eCommerce,Q3 2023,Meta,1.5305,3.77
+Shoppio,eCommerce,Q3 2023,TikTok,1.1725,3.11
+Shoppio,eCommerce,Q3 2023,YouTube,0.9476,4.07
+Shoppio,eCommerce,Q3 2023,CTV,0.5861,2.25
+Patchwork,eCommerce,Q3 2023,Meta,0.4921,3.48
+Patchwork,eCommerce,Q3 2023,TikTok,0.4166,3.43
+Patchwork,eCommerce,Q3 2023,YouTube,0.3087,3.98
+Patchwork,eCommerce,Q3 2023,CTV,0.1752,2.21
+Cartly,eCommerce,Q4 2023,Meta,1.6559,3.95
+Cartly,eCommerce,Q4 2023,TikTok,1.3594,3.34
+Cartly,eCommerce,Q4 2023,YouTube,1.0335,4.41
+Cartly,eCommerce,Q4 2023,CTV,0.5682,2.41
+Velora,eCommerce,Q4 2023,Meta,0.9679,4.03
+Velora,eCommerce,Q4 2023,TikTok,0.8257,3.62
+Velora,eCommerce,Q4 2023,YouTube,0.621,4.65
+Velora,eCommerce,Q4 2023,CTV,0.3906,2.38
+Bundlr,eCommerce,Q4 2023,Meta,2.0528,3.72
+Bundlr,eCommerce,Q4 2023,TikTok,1.555,3.53
+Bundlr,eCommerce,Q4 2023,YouTube,1.1973,4.83
+Bundlr,eCommerce,Q4 2023,CTV,0.7516,2.14
+Shoppio,eCommerce,Q4 2023,Meta,2.0071,3.99
+Shoppio,eCommerce,Q4 2023,TikTok,1.7117,3.85
+Shoppio,eCommerce,Q4 2023,YouTube,1.2386,3.99
+Shoppio,eCommerce,Q4 2023,CTV,0.761,2.5
+Patchwork,eCommerce,Q4 2023,Meta,0.7696,4.35
+Patchwork,eCommerce,Q4 2023,TikTok,0.6726,3.5
+Patchwork,eCommerce,Q4 2023,YouTube,0.4554,4.77
+Patchwork,eCommerce,Q4 2023,CTV,0.2825,2.17
+Cartly,eCommerce,Q1 2024,Meta,1.3567,3.79
+Cartly,eCommerce,Q1 2024,TikTok,1.3495,3.3
+Cartly,eCommerce,Q1 2024,YouTube,0.8658,4.89
+Cartly,eCommerce,Q1 2024,CTV,0.4537,2.09
+Velora,eCommerce,Q1 2024,Meta,0.918,3.73
+Velora,eCommerce,Q1 2024,TikTok,0.8234,3.76
+Velora,eCommerce,Q1 2024,YouTube,0.6481,4.53
+Velora,eCommerce,Q1 2024,CTV,0.3014,2.0
+Bundlr,eCommerce,Q1 2024,Meta,1.4921,4.2
+Bundlr,eCommerce,Q1 2024,TikTok,1.4448,3.53
+Bundlr,eCommerce,Q1 2024,YouTube,1.1263,4.62
+Bundlr,eCommerce,Q1 2024,CTV,0.548,2.43
+Shoppio,eCommerce,Q1 2024,Meta,1.7106,3.67
+Shoppio,eCommerce,Q1 2024,TikTok,1.5205,3.88
+Shoppio,eCommerce,Q1 2024,YouTube,1.1371,4.31
+Shoppio,eCommerce,Q1 2024,CTV,0.6009,2.35
+Patchwork,eCommerce,Q1 2024,Meta,0.6271,4.43
+Patchwork,eCommerce,Q1 2024,TikTok,0.5851,3.57
+Patchwork,eCommerce,Q1 2024,YouTube,0.459,4.1
+Patchwork,eCommerce,Q1 2024,CTV,0.2232,2.22
+Cartly,eCommerce,Q2 2024,Meta,1.1493,4.49
+Cartly,eCommerce,Q2 2024,TikTok,1.2563,3.53
+Cartly,eCommerce,Q2 2024,YouTube,0.8476,4.05
+Cartly,eCommerce,Q2 2024,CTV,0.3685,2.47
+Velora,eCommerce,Q2 2024,Meta,0.5892,4.1
+Velora,eCommerce,Q2 2024,TikTok,0.6601,3.88
+Velora,eCommerce,Q2 2024,YouTube,0.4463,4.48
+Velora,eCommerce,Q2 2024,CTV,0.2067,2.25
+Bundlr,eCommerce,Q2 2024,Meta,1.2558,4.03
+Bundlr,eCommerce,Q2 2024,TikTok,1.2242,3.34
+Bundlr,eCommerce,Q2 2024,YouTube,0.888,4.93
+Bundlr,eCommerce,Q2 2024,CTV,0.3879,2.05
+Shoppio,eCommerce,Q2 2024,Meta,1.2023,4.39
+Shoppio,eCommerce,Q2 2024,TikTok,1.3084,3.26
+Shoppio,eCommerce,Q2 2024,YouTube,0.9628,4.21
+Shoppio,eCommerce,Q2 2024,CTV,0.4217,2.1
+Patchwork,eCommerce,Q2 2024,Meta,0.3789,3.64
+Patchwork,eCommerce,Q2 2024,TikTok,0.4119,3.18
+Patchwork,eCommerce,Q2 2024,YouTube,0.2957,4.78
+Patchwork,eCommerce,Q2 2024,CTV,0.1375,2.19
+Cartly,eCommerce,Q3 2024,Meta,1.0702,4.46
+Cartly,eCommerce,Q3 2024,TikTok,1.1422,3.33
+Cartly,eCommerce,Q3 2024,YouTube,0.7835,4.35
+Cartly,eCommerce,Q3 2024,CTV,0.3423,2.27
+Velora,eCommerce,Q3 2024,Meta,0.5922,4.14
+Velora,eCommerce,Q3 2024,TikTok,0.6831,3.89
+Velora,eCommerce,Q3 2024,YouTube,0.452,5.1
+Velora,eCommerce,Q3 2024,CTV,0.1897,2.51
+Bundlr,eCommerce,Q3 2024,Meta,1.2852,4.41
+Bundlr,eCommerce,Q3 2024,TikTok,1.5018,3.73
+Bundlr,eCommerce,Q3 2024,YouTube,1.0011,4.22
+Bundlr,eCommerce,Q3 2024,CTV,0.4035,2.32
+Shoppio,eCommerce,Q3 2024,Meta,1.3202,4.0
+Shoppio,eCommerce,Q3 2024,TikTok,1.6237,3.4
+Shoppio,eCommerce,Q3 2024,YouTube,1.0082,4.61
+Shoppio,eCommerce,Q3 2024,CTV,0.4372,2.17
+Patchwork,eCommerce,Q3 2024,Meta,0.3911,3.95
+Patchwork,eCommerce,Q3 2024,TikTok,0.4702,3.76
+Patchwork,eCommerce,Q3 2024,YouTube,0.3098,5.13
+Patchwork,eCommerce,Q3 2024,CTV,0.1406,2.3
+Cartly,eCommerce,Q4 2024,Meta,1.347,4.51
+Cartly,eCommerce,Q4 2024,TikTok,1.858,3.91
+Cartly,eCommerce,Q4 2024,YouTube,1.1542,4.83
+Cartly,eCommerce,Q4 2024,CTV,0.4645,2.47
+Velora,eCommerce,Q4 2024,Meta,0.7857,4.52
+Velora,eCommerce,Q4 2024,TikTok,0.9846,3.74
+Velora,eCommerce,Q4 2024,YouTube,0.6184,4.94
+Velora,eCommerce,Q4 2024,CTV,0.2573,2.59
+Bundlr,eCommerce,Q4 2024,Meta,1.6093,4.46
+Bundlr,eCommerce,Q4 2024,TikTok,2.0791,3.89
+Bundlr,eCommerce,Q4 2024,YouTube,1.3497,5.18
+Bundlr,eCommerce,Q4 2024,CTV,0.5214,2.39
+Shoppio,eCommerce,Q4 2024,Meta,1.6194,3.83
+Shoppio,eCommerce,Q4 2024,TikTok,2.1823,3.71
+Shoppio,eCommerce,Q4 2024,YouTube,1.3594,4.71
+Shoppio,eCommerce,Q4 2024,CTV,0.5901,2.51
+Patchwork,eCommerce,Q4 2024,Meta,0.6586,4.59
+Patchwork,eCommerce,Q4 2024,TikTok,0.8346,3.31
+Patchwork,eCommerce,Q4 2024,YouTube,0.5246,4.86
+Patchwork,eCommerce,Q4 2024,CTV,0.2293,2.5
+Stackify,SaaS,Q1 2023,Meta,1.3607,2.64
+Stackify,SaaS,Q1 2023,TikTok,0.5692,2.78
+Stackify,SaaS,Q1 2023,YouTube,1.3848,3.15
+Stackify,SaaS,Q1 2023,CTV,0.6179,1.64
+Flowdesk,SaaS,Q1 2023,Meta,1.5925,2.87
+Flowdesk,SaaS,Q1 2023,TikTok,0.6453,2.81
+Flowdesk,SaaS,Q1 2023,YouTube,1.579,3.59
+Flowdesk,SaaS,Q1 2023,CTV,0.6216,1.76
+Nexlio,SaaS,Q1 2023,Meta,1.0995,2.94
+Nexlio,SaaS,Q1 2023,TikTok,0.5105,2.23
+Nexlio,SaaS,Q1 2023,YouTube,1.1535,3.49
+Nexlio,SaaS,Q1 2023,CTV,0.4833,1.6
+Draftbit,SaaS,Q1 2023,Meta,1.1053,3.17
+Draftbit,SaaS,Q1 2023,TikTok,0.5064,2.28
+Draftbit,SaaS,Q1 2023,YouTube,1.2159,3.53
+Draftbit,SaaS,Q1 2023,CTV,0.4725,1.75
+Klearbit,SaaS,Q1 2023,Meta,1.2993,2.99
+Klearbit,SaaS,Q1 2023,TikTok,0.5314,2.27
+Klearbit,SaaS,Q1 2023,YouTube,1.282,2.87
+Klearbit,SaaS,Q1 2023,CTV,0.5016,1.48
+Stackify,SaaS,Q2 2023,Meta,1.0987,3.2
+Stackify,SaaS,Q2 2023,TikTok,0.5517,2.27
+Stackify,SaaS,Q2 2023,YouTube,1.1305,2.93
+Stackify,SaaS,Q2 2023,CTV,0.4794,1.76
+Flowdesk,SaaS,Q2 2023,Meta,1.2428,2.6
+Flowdesk,SaaS,Q2 2023,TikTok,0.5811,2.81
+Flowdesk,SaaS,Q2 2023,YouTube,1.3024,3.43
+Flowdesk,SaaS,Q2 2023,CTV,0.511,1.46
+Nexlio,SaaS,Q2 2023,Meta,0.851,2.92
+Nexlio,SaaS,Q2 2023,TikTok,0.4372,2.63
+Nexlio,SaaS,Q2 2023,YouTube,0.9977,3.01
+Nexlio,SaaS,Q2 2023,CTV,0.382,1.52
+Draftbit,SaaS,Q2 2023,Meta,0.9424,3.25
+Draftbit,SaaS,Q2 2023,TikTok,0.4375,2.28
+Draftbit,SaaS,Q2 2023,YouTube,0.9851,2.92
+Draftbit,SaaS,Q2 2023,CTV,0.3972,1.72
+Klearbit,SaaS,Q2 2023,Meta,0.9237,2.69
+Klearbit,SaaS,Q2 2023,TikTok,0.492,2.52
+Klearbit,SaaS,Q2 2023,YouTube,1.0786,3.39
+Klearbit,SaaS,Q2 2023,CTV,0.4075,1.5
+Stackify,SaaS,Q3 2023,Meta,1.1854,3.0
+Stackify,SaaS,Q3 2023,TikTok,0.6837,2.67
+Stackify,SaaS,Q3 2023,YouTube,1.4515,3.04
+Stackify,SaaS,Q3 2023,CTV,0.4439,1.62
+Flowdesk,SaaS,Q3 2023,Meta,1.281,2.69
+Flowdesk,SaaS,Q3 2023,TikTok,0.7151,2.46
+Flowdesk,SaaS,Q3 2023,YouTube,1.5018,3.41
+Flowdesk,SaaS,Q3 2023,CTV,0.5013,1.62
+Nexlio,SaaS,Q3 2023,Meta,0.883,3.01
+Nexlio,SaaS,Q3 2023,TikTok,0.4886,2.29
+Nexlio,SaaS,Q3 2023,YouTube,1.019,3.3
+Nexlio,SaaS,Q3 2023,CTV,0.3215,1.69
+Draftbit,SaaS,Q3 2023,Meta,0.994,3.05
+Draftbit,SaaS,Q3 2023,TikTok,0.5385,2.47
+Draftbit,SaaS,Q3 2023,YouTube,1.1274,3.36
+Draftbit,SaaS,Q3 2023,CTV,0.3481,1.71
+Klearbit,SaaS,Q3 2023,Meta,1.0697,3.12
+Klearbit,SaaS,Q3 2023,TikTok,0.6139,2.84
+Klearbit,SaaS,Q3 2023,YouTube,1.1978,3.33
+Klearbit,SaaS,Q3 2023,CTV,0.4046,1.59
+Stackify,SaaS,Q4 2023,Meta,1.5147,2.71
+Stackify,SaaS,Q4 2023,TikTok,0.8907,2.83
+Stackify,SaaS,Q4 2023,YouTube,1.6437,3.18
+Stackify,SaaS,Q4 2023,CTV,0.509,1.55
+Flowdesk,SaaS,Q4 2023,Meta,1.7877,2.64
+Flowdesk,SaaS,Q4 2023,TikTok,1.1301,2.83
+Flowdesk,SaaS,Q4 2023,YouTube,1.9633,3.08
+Flowdesk,SaaS,Q4 2023,CTV,0.6027,1.53
+Nexlio,SaaS,Q4 2023,Meta,1.2237,3.34
+Nexlio,SaaS,Q4 2023,TikTok,0.7461,2.49
+Nexlio,SaaS,Q4 2023,YouTube,1.3645,3.52
+Nexlio,SaaS,Q4 2023,CTV,0.3891,1.74
+Draftbit,SaaS,Q4 2023,Meta,1.2097,3.0
+Draftbit,SaaS,Q4 2023,TikTok,0.7511,2.4
+Draftbit,SaaS,Q4 2023,YouTube,1.5268,3.75
+Draftbit,SaaS,Q4 2023,CTV,0.4369,1.81
+Klearbit,SaaS,Q4 2023,Meta,1.2649,2.95
+Klearbit,SaaS,Q4 2023,TikTok,0.8198,2.35
+Klearbit,SaaS,Q4 2023,YouTube,1.5948,3.3
+Klearbit,SaaS,Q4 2023,CTV,0.4558,1.54
+Stackify,SaaS,Q1 2024,Meta,1.3048,2.69
+Stackify,SaaS,Q1 2024,TikTok,0.8433,2.51
+Stackify,SaaS,Q1 2024,YouTube,1.5111,3.47
+Stackify,SaaS,Q1 2024,CTV,0.358,1.53
+Flowdesk,SaaS,Q1 2024,Meta,1.3888,3.12
+Flowdesk,SaaS,Q1 2024,TikTok,0.96,2.75
+Flowdesk,SaaS,Q1 2024,YouTube,1.684,3.04
+Flowdesk,SaaS,Q1 2024,CTV,0.3775,1.71
+Nexlio,SaaS,Q1 2024,Meta,1.1117,3.01
+Nexlio,SaaS,Q1 2024,TikTok,0.7809,2.86
+Nexlio,SaaS,Q1 2024,YouTube,1.3009,3.73
+Nexlio,SaaS,Q1 2024,CTV,0.3117,1.84
+Draftbit,SaaS,Q1 2024,Meta,0.99,3.04
+Draftbit,SaaS,Q1 2024,TikTok,0.6638,2.58
+Draftbit,SaaS,Q1 2024,YouTube,1.2846,3.5
+Draftbit,SaaS,Q1 2024,CTV,0.2745,1.63
+Klearbit,SaaS,Q1 2024,Meta,1.0054,3.33
+Klearbit,SaaS,Q1 2024,TikTok,0.7588,2.52
+Klearbit,SaaS,Q1 2024,YouTube,1.3385,2.99
+Klearbit,SaaS,Q1 2024,CTV,0.303,1.78
+Stackify,SaaS,Q2 2024,Meta,1.0802,3.14
+Stackify,SaaS,Q2 2024,TikTok,0.807,2.84
+Stackify,SaaS,Q2 2024,YouTube,1.3542,3.62
+Stackify,SaaS,Q2 2024,CTV,0.2874,1.83
+Flowdesk,SaaS,Q2 2024,Meta,1.003,3.22
+Flowdesk,SaaS,Q2 2024,TikTok,0.8411,2.71
+Flowdesk,SaaS,Q2 2024,YouTube,1.3719,3.82
+Flowdesk,SaaS,Q2 2024,CTV,0.3019,1.63
+Nexlio,SaaS,Q2 2024,Meta,0.9168,2.94
+Nexlio,SaaS,Q2 2024,TikTok,0.6713,2.38
+Nexlio,SaaS,Q2 2024,YouTube,1.1655,3.43
+Nexlio,SaaS,Q2 2024,CTV,0.2523,1.7
+Draftbit,SaaS,Q2 2024,Meta,0.7474,3.27
+Draftbit,SaaS,Q2 2024,TikTok,0.5702,2.71
+Draftbit,SaaS,Q2 2024,YouTube,0.9991,3.78
+Draftbit,SaaS,Q2 2024,CTV,0.2109,1.53
+Klearbit,SaaS,Q2 2024,Meta,0.7217,2.77
+Klearbit,SaaS,Q2 2024,TikTok,0.6314,2.81
+Klearbit,SaaS,Q2 2024,YouTube,1.0132,3.74
+Klearbit,SaaS,Q2 2024,CTV,0.2123,1.84
+Stackify,SaaS,Q3 2024,Meta,0.9612,3.18
+Stackify,SaaS,Q3 2024,TikTok,0.9735,2.38
+Stackify,SaaS,Q3 2024,YouTube,1.3934,3.62
+Stackify,SaaS,Q3 2024,CTV,0.2331,1.7
+Flowdesk,SaaS,Q3 2024,Meta,1.0944,2.89
+Flowdesk,SaaS,Q3 2024,TikTok,1.0414,2.6
+Flowdesk,SaaS,Q3 2024,YouTube,1.5622,3.31
+Flowdesk,SaaS,Q3 2024,CTV,0.2706,1.69
+Nexlio,SaaS,Q3 2024,Meta,0.8416,2.86
+Nexlio,SaaS,Q3 2024,TikTok,0.6983,2.6
+Nexlio,SaaS,Q3 2024,YouTube,1.146,3.73
+Nexlio,SaaS,Q3 2024,CTV,0.2135,1.65
+Draftbit,SaaS,Q3 2024,Meta,0.7566,3.14
+Draftbit,SaaS,Q3 2024,TikTok,0.7918,2.83
+Draftbit,SaaS,Q3 2024,YouTube,1.1251,3.38
+Draftbit,SaaS,Q3 2024,CTV,0.2109,1.74
+Klearbit,SaaS,Q3 2024,Meta,0.7975,2.77
+Klearbit,SaaS,Q3 2024,TikTok,0.7233,2.39
+Klearbit,SaaS,Q3 2024,YouTube,1.1248,3.59
+Klearbit,SaaS,Q3 2024,CTV,0.1988,1.7
+Stackify,SaaS,Q4 2024,Meta,1.296,3.15
+Stackify,SaaS,Q4 2024,TikTok,1.259,2.99
+Stackify,SaaS,Q4 2024,YouTube,1.7858,3.36
+Stackify,SaaS,Q4 2024,CTV,0.2451,1.77
+Flowdesk,SaaS,Q4 2024,Meta,1.3625,3.24
+Flowdesk,SaaS,Q4 2024,TikTok,1.356,2.56
+Flowdesk,SaaS,Q4 2024,YouTube,1.9436,3.22
+Flowdesk,SaaS,Q4 2024,CTV,0.2622,1.66
+Nexlio,SaaS,Q4 2024,Meta,1.124,3.33
+Nexlio,SaaS,Q4 2024,TikTok,1.1102,2.72
+Nexlio,SaaS,Q4 2024,YouTube,1.7106,3.66
+Nexlio,SaaS,Q4 2024,CTV,0.2088,1.93
+Draftbit,SaaS,Q4 2024,Meta,1.0063,3.17
+Draftbit,SaaS,Q4 2024,TikTok,1.0309,2.83
+Draftbit,SaaS,Q4 2024,YouTube,1.659,3.52
+Draftbit,SaaS,Q4 2024,CTV,0.1931,1.56
+Klearbit,SaaS,Q4 2024,Meta,0.9514,2.78
+Klearbit,SaaS,Q4 2024,TikTok,1.0075,2.45
+Klearbit,SaaS,Q4 2024,YouTube,1.483,3.53
+Klearbit,SaaS,Q4 2024,CTV,0.1817,1.57
+Glyph,Mobile Apps,Q1 2023,Meta,0.8895,3.45
+Glyph,Mobile Apps,Q1 2023,TikTok,0.6631,2.79
+Glyph,Mobile Apps,Q1 2023,YouTube,0.4993,3.49
+Glyph,Mobile Apps,Q1 2023,CTV,0.2854,1.98
+Routr,Mobile Apps,Q1 2023,Meta,1.138,3.76
+Routr,Mobile Apps,Q1 2023,TikTok,0.9505,2.9
+Routr,Mobile Apps,Q1 2023,YouTube,0.5897,3.72
+Routr,Mobile Apps,Q1 2023,CTV,0.3618,2.07
+Taskly,Mobile Apps,Q1 2023,Meta,1.8407,3.88
+Taskly,Mobile Apps,Q1 2023,TikTok,1.3944,3.05
+Taskly,Mobile Apps,Q1 2023,YouTube,1.0217,3.63
+Taskly,Mobile Apps,Q1 2023,CTV,0.5576,1.81
+Notio,Mobile Apps,Q1 2023,Meta,0.8432,3.26
+Notio,Mobile Apps,Q1 2023,TikTok,0.6679,2.79
+Notio,Mobile Apps,Q1 2023,YouTube,0.4845,3.71
+Notio,Mobile Apps,Q1 2023,CTV,0.2887,2.02
+Vaultly,Mobile Apps,Q1 2023,Meta,0.7598,3.82
+Vaultly,Mobile Apps,Q1 2023,TikTok,0.6552,2.83
+Vaultly,Mobile Apps,Q1 2023,YouTube,0.4461,4.3
+Vaultly,Mobile Apps,Q1 2023,CTV,0.2489,2.18
+Glyph,Mobile Apps,Q2 2023,Meta,0.6551,3.98
+Glyph,Mobile Apps,Q2 2023,TikTok,0.5476,3.35
+Glyph,Mobile Apps,Q2 2023,YouTube,0.3402,4.3
+Glyph,Mobile Apps,Q2 2023,CTV,0.1947,1.87
+Routr,Mobile Apps,Q2 2023,Meta,0.9852,3.2
+Routr,Mobile Apps,Q2 2023,TikTok,0.8168,3.0
+Routr,Mobile Apps,Q2 2023,YouTube,0.5097,3.69
+Routr,Mobile Apps,Q2 2023,CTV,0.31,2.1
+Taskly,Mobile Apps,Q2 2023,Meta,1.4895,3.9
+Taskly,Mobile Apps,Q2 2023,TikTok,1.3394,2.84
+Taskly,Mobile Apps,Q2 2023,YouTube,0.7851,4.19
+Taskly,Mobile Apps,Q2 2023,CTV,0.4336,2.01
+Notio,Mobile Apps,Q2 2023,Meta,0.6001,3.15
+Notio,Mobile Apps,Q2 2023,TikTok,0.5962,3.18
+Notio,Mobile Apps,Q2 2023,YouTube,0.3304,4.39
+Notio,Mobile Apps,Q2 2023,CTV,0.2019,2.02
+Vaultly,Mobile Apps,Q2 2023,Meta,0.651,3.18
+Vaultly,Mobile Apps,Q2 2023,TikTok,0.5891,2.96
+Vaultly,Mobile Apps,Q2 2023,YouTube,0.3717,4.33
+Vaultly,Mobile Apps,Q2 2023,CTV,0.1864,2.05
+Glyph,Mobile Apps,Q3 2023,Meta,0.8069,3.39
+Glyph,Mobile Apps,Q3 2023,TikTok,0.7354,3.19
+Glyph,Mobile Apps,Q3 2023,YouTube,0.3988,4.23
+Glyph,Mobile Apps,Q3 2023,CTV,0.2417,2.06
+Routr,Mobile Apps,Q3 2023,Meta,1.067,3.53
+Routr,Mobile Apps,Q3 2023,TikTok,0.9457,2.78
+Routr,Mobile Apps,Q3 2023,YouTube,0.5493,4.07
+Routr,Mobile Apps,Q3 2023,CTV,0.3014,1.83
+Taskly,Mobile Apps,Q3 2023,Meta,1.4744,3.76
+Taskly,Mobile Apps,Q3 2023,TikTok,1.3439,3.5
+Taskly,Mobile Apps,Q3 2023,YouTube,0.7542,3.76
+Taskly,Mobile Apps,Q3 2023,CTV,0.4802,2.23
+Notio,Mobile Apps,Q3 2023,Meta,0.6698,3.81
+Notio,Mobile Apps,Q3 2023,TikTok,0.6689,3.06
+Notio,Mobile Apps,Q3 2023,YouTube,0.3559,4.29
+Notio,Mobile Apps,Q3 2023,CTV,0.2122,2.17
+Vaultly,Mobile Apps,Q3 2023,Meta,0.7764,3.95
+Vaultly,Mobile Apps,Q3 2023,TikTok,0.816,3.38
+Vaultly,Mobile Apps,Q3 2023,YouTube,0.4095,3.77
+Vaultly,Mobile Apps,Q3 2023,CTV,0.2597,1.8
+Glyph,Mobile Apps,Q4 2023,Meta,0.9944,3.84
+Glyph,Mobile Apps,Q4 2023,TikTok,1.1295,3.11
+Glyph,Mobile Apps,Q4 2023,YouTube,0.5511,4.21
+Glyph,Mobile Apps,Q4 2023,CTV,0.3311,2.01
+Routr,Mobile Apps,Q4 2023,Meta,1.4262,3.62
+Routr,Mobile Apps,Q4 2023,TikTok,1.363,3.1
+Routr,Mobile Apps,Q4 2023,YouTube,0.7401,3.74
+Routr,Mobile Apps,Q4 2023,CTV,0.4144,2.14
+Taskly,Mobile Apps,Q4 2023,Meta,1.9417,3.42
+Taskly,Mobile Apps,Q4 2023,TikTok,1.8243,3.39
+Taskly,Mobile Apps,Q4 2023,YouTube,1.0745,3.88
+Taskly,Mobile Apps,Q4 2023,CTV,0.566,1.9
+Notio,Mobile Apps,Q4 2023,Meta,0.9195,3.44
+Notio,Mobile Apps,Q4 2023,TikTok,0.9157,3.18
+Notio,Mobile Apps,Q4 2023,YouTube,0.5493,4.25
+Notio,Mobile Apps,Q4 2023,CTV,0.2986,1.86
+Vaultly,Mobile Apps,Q4 2023,Meta,0.9359,3.88
+Vaultly,Mobile Apps,Q4 2023,TikTok,1.074,3.5
+Vaultly,Mobile Apps,Q4 2023,YouTube,0.575,4.58
+Vaultly,Mobile Apps,Q4 2023,CTV,0.3315,1.84
+Glyph,Mobile Apps,Q1 2024,Meta,0.7282,3.74
+Glyph,Mobile Apps,Q1 2024,TikTok,0.8389,3.5
+Glyph,Mobile Apps,Q1 2024,YouTube,0.4756,4.19
+Glyph,Mobile Apps,Q1 2024,CTV,0.223,1.95
+Routr,Mobile Apps,Q1 2024,Meta,1.072,3.76
+Routr,Mobile Apps,Q1 2024,TikTok,1.2532,3.07
+Routr,Mobile Apps,Q1 2024,YouTube,0.627,4.06
+Routr,Mobile Apps,Q1 2024,CTV,0.3309,2.21
+Taskly,Mobile Apps,Q1 2024,Meta,1.6916,3.35
+Taskly,Mobile Apps,Q1 2024,TikTok,1.9968,2.92
+Taskly,Mobile Apps,Q1 2024,YouTube,0.9629,4.5
+Taskly,Mobile Apps,Q1 2024,CTV,0.4755,2.03
+Notio,Mobile Apps,Q1 2024,Meta,0.7468,3.88
+Notio,Mobile Apps,Q1 2024,TikTok,0.9649,3.52
+Notio,Mobile Apps,Q1 2024,YouTube,0.4731,4.18
+Notio,Mobile Apps,Q1 2024,CTV,0.2335,1.95
+Vaultly,Mobile Apps,Q1 2024,Meta,0.8005,4.03
+Vaultly,Mobile Apps,Q1 2024,TikTok,0.9302,3.24
+Vaultly,Mobile Apps,Q1 2024,YouTube,0.4707,4.18
+Vaultly,Mobile Apps,Q1 2024,CTV,0.2369,2.04
+Glyph,Mobile Apps,Q2 2024,Meta,0.538,4.14
+Glyph,Mobile Apps,Q2 2024,TikTok,0.7551,3.62
+Glyph,Mobile Apps,Q2 2024,YouTube,0.3787,4.25
+Glyph,Mobile Apps,Q2 2024,CTV,0.1634,1.97
+Routr,Mobile Apps,Q2 2024,Meta,0.7877,4.1
+Routr,Mobile Apps,Q2 2024,TikTok,1.0817,3.35
+Routr,Mobile Apps,Q2 2024,YouTube,0.5796,4.1
+Routr,Mobile Apps,Q2 2024,CTV,0.2507,1.94
+Taskly,Mobile Apps,Q2 2024,Meta,1.0975,3.95
+Taskly,Mobile Apps,Q2 2024,TikTok,1.3948,2.99
+Taskly,Mobile Apps,Q2 2024,YouTube,0.7788,4.04
+Taskly,Mobile Apps,Q2 2024,CTV,0.2954,2.02
+Notio,Mobile Apps,Q2 2024,Meta,0.5656,3.96
+Notio,Mobile Apps,Q2 2024,TikTok,0.7718,3.04
+Notio,Mobile Apps,Q2 2024,YouTube,0.4123,4.14
+Notio,Mobile Apps,Q2 2024,CTV,0.1701,1.85
+Vaultly,Mobile Apps,Q2 2024,Meta,0.5173,3.34
+Vaultly,Mobile Apps,Q2 2024,TikTok,0.7074,2.97
+Vaultly,Mobile Apps,Q2 2024,YouTube,0.3554,4.33
+Vaultly,Mobile Apps,Q2 2024,CTV,0.1577,2.31
+Glyph,Mobile Apps,Q3 2024,Meta,0.5349,3.74
+Glyph,Mobile Apps,Q3 2024,TikTok,0.7952,3.38
+Glyph,Mobile Apps,Q3 2024,YouTube,0.3874,4.7
+Glyph,Mobile Apps,Q3 2024,CTV,0.163,1.96
+Routr,Mobile Apps,Q3 2024,Meta,0.8493,3.36
+Routr,Mobile Apps,Q3 2024,TikTok,1.2065,3.61
+Routr,Mobile Apps,Q3 2024,YouTube,0.6288,4.75
+Routr,Mobile Apps,Q3 2024,CTV,0.2615,2.2
+Taskly,Mobile Apps,Q3 2024,Meta,1.2592,3.65
+Taskly,Mobile Apps,Q3 2024,TikTok,1.8368,3.23
+Taskly,Mobile Apps,Q3 2024,YouTube,0.8964,4.47
+Taskly,Mobile Apps,Q3 2024,CTV,0.3814,2.33
+Notio,Mobile Apps,Q3 2024,Meta,0.6105,3.63
+Notio,Mobile Apps,Q3 2024,TikTok,0.8858,3.25
+Notio,Mobile Apps,Q3 2024,YouTube,0.4252,3.83
+Notio,Mobile Apps,Q3 2024,CTV,0.1968,2.2
+Vaultly,Mobile Apps,Q3 2024,Meta,0.5679,3.62
+Vaultly,Mobile Apps,Q3 2024,TikTok,0.8746,3.52
+Vaultly,Mobile Apps,Q3 2024,YouTube,0.4797,3.99
+Vaultly,Mobile Apps,Q3 2024,CTV,0.2003,1.93
+Glyph,Mobile Apps,Q4 2024,Meta,0.662,3.62
+Glyph,Mobile Apps,Q4 2024,TikTok,1.2089,3.67
+Glyph,Mobile Apps,Q4 2024,YouTube,0.5654,4.34
+Glyph,Mobile Apps,Q4 2024,CTV,0.2206,2.38
+Routr,Mobile Apps,Q4 2024,Meta,0.886,3.93
+Routr,Mobile Apps,Q4 2024,TikTok,1.5136,3.72
+Routr,Mobile Apps,Q4 2024,YouTube,0.7654,4.48
+Routr,Mobile Apps,Q4 2024,CTV,0.2635,2.09
+Taskly,Mobile Apps,Q4 2024,Meta,1.4865,3.76
+Taskly,Mobile Apps,Q4 2024,TikTok,2.6285,3.62
+Taskly,Mobile Apps,Q4 2024,YouTube,1.2078,4.34
+Taskly,Mobile Apps,Q4 2024,CTV,0.4498,2.21
+Notio,Mobile Apps,Q4 2024,Meta,0.669,4.19
+Notio,Mobile Apps,Q4 2024,TikTok,1.2439,3.61
+Notio,Mobile Apps,Q4 2024,YouTube,0.6264,4.55
+Notio,Mobile Apps,Q4 2024,CTV,0.2214,2.28
+Vaultly,Mobile Apps,Q4 2024,Meta,0.8181,3.58
+Vaultly,Mobile Apps,Q4 2024,TikTok,1.4212,3.17
+Vaultly,Mobile Apps,Q4 2024,YouTube,0.6729,4.38
+Vaultly,Mobile Apps,Q4 2024,CTV,0.2501,2.0
+Graze,DTC,Q1 2023,Meta,1.0522,2.92
+Graze,DTC,Q1 2023,TikTok,0.4967,2.54
+Graze,DTC,Q1 2023,YouTube,0.4239,4.03
+Graze,DTC,Q1 2023,CTV,0.4578,1.65
+Hatchful,DTC,Q1 2023,Meta,1.8046,3.53
+Hatchful,DTC,Q1 2023,TikTok,0.902,2.51
+Hatchful,DTC,Q1 2023,YouTube,0.7221,3.85
+Hatchful,DTC,Q1 2023,CTV,0.818,1.97
+Kindling,DTC,Q1 2023,Meta,0.8547,3.46
+Kindling,DTC,Q1 2023,TikTok,0.4109,2.75
+Kindling,DTC,Q1 2023,YouTube,0.3902,3.6
+Kindling,DTC,Q1 2023,CTV,0.4416,1.87
+Sprig,DTC,Q1 2023,Meta,1.179,3.21
+Sprig,DTC,Q1 2023,TikTok,0.495,2.95
+Sprig,DTC,Q1 2023,YouTube,0.5038,3.44
+Sprig,DTC,Q1 2023,CTV,0.5219,1.77
+Golde,DTC,Q1 2023,Meta,0.8398,3.09
+Golde,DTC,Q1 2023,TikTok,0.4062,3.02
+Golde,DTC,Q1 2023,YouTube,0.3673,3.53
+Golde,DTC,Q1 2023,CTV,0.3807,1.91
+Graze,DTC,Q2 2023,Meta,0.7736,3.54
+Graze,DTC,Q2 2023,TikTok,0.377,3.09
+Graze,DTC,Q2 2023,YouTube,0.3387,3.34
+Graze,DTC,Q2 2023,CTV,0.3607,1.63
+Hatchful,DTC,Q2 2023,Meta,1.2933,3.19
+Hatchful,DTC,Q2 2023,TikTok,0.7396,2.52
+Hatchful,DTC,Q2 2023,YouTube,0.6581,3.93
+Hatchful,DTC,Q2 2023,CTV,0.6144,1.67
+Kindling,DTC,Q2 2023,Meta,0.6752,3.27
+Kindling,DTC,Q2 2023,TikTok,0.3456,2.56
+Kindling,DTC,Q2 2023,YouTube,0.2949,3.85
+Kindling,DTC,Q2 2023,CTV,0.2892,1.93
+Sprig,DTC,Q2 2023,Meta,0.9309,3.21
+Sprig,DTC,Q2 2023,TikTok,0.4522,2.64
+Sprig,DTC,Q2 2023,YouTube,0.3998,3.86
+Sprig,DTC,Q2 2023,CTV,0.3946,1.64
+Golde,DTC,Q2 2023,Meta,0.5893,3.49
+Golde,DTC,Q2 2023,TikTok,0.3117,3.17
+Golde,DTC,Q2 2023,YouTube,0.2716,3.78
+Golde,DTC,Q2 2023,CTV,0.284,1.77
+Graze,DTC,Q3 2023,Meta,0.8637,3.57
+Graze,DTC,Q3 2023,TikTok,0.4456,2.68
+Graze,DTC,Q3 2023,YouTube,0.3931,3.5
+Graze,DTC,Q3 2023,CTV,0.3764,1.87
+Hatchful,DTC,Q3 2023,Meta,1.4391,3.44
+Hatchful,DTC,Q3 2023,TikTok,0.7387,2.56
+Hatchful,DTC,Q3 2023,YouTube,0.6628,3.67
+Hatchful,DTC,Q3 2023,CTV,0.5983,1.81
+Kindling,DTC,Q3 2023,Meta,0.7891,3.32
+Kindling,DTC,Q3 2023,TikTok,0.4269,2.71
+Kindling,DTC,Q3 2023,YouTube,0.3595,3.52
+Kindling,DTC,Q3 2023,CTV,0.3426,1.92
+Sprig,DTC,Q3 2023,Meta,0.8899,3.05
+Sprig,DTC,Q3 2023,TikTok,0.5805,2.97
+Sprig,DTC,Q3 2023,YouTube,0.4336,4.03
+Sprig,DTC,Q3 2023,CTV,0.4287,1.83
+Golde,DTC,Q3 2023,Meta,0.6024,3.05
+Golde,DTC,Q3 2023,TikTok,0.3736,2.66
+Golde,DTC,Q3 2023,YouTube,0.3126,3.43
+Golde,DTC,Q3 2023,CTV,0.2727,1.71
+Graze,DTC,Q4 2023,Meta,1.0124,3.02
+Graze,DTC,Q4 2023,TikTok,0.6855,2.78
+Graze,DTC,Q4 2023,YouTube,0.5332,3.33
+Graze,DTC,Q4 2023,CTV,0.453,1.76
+Hatchful,DTC,Q4 2023,Meta,1.841,3.62
+Hatchful,DTC,Q4 2023,TikTok,1.2527,2.62
+Hatchful,DTC,Q4 2023,YouTube,0.9306,3.39
+Hatchful,DTC,Q4 2023,CTV,0.851,1.7
+Kindling,DTC,Q4 2023,Meta,1.1038,3.57
+Kindling,DTC,Q4 2023,TikTok,0.6583,3.25
+Kindling,DTC,Q4 2023,YouTube,0.5117,3.64
+Kindling,DTC,Q4 2023,CTV,0.4531,2.07
+Sprig,DTC,Q4 2023,Meta,1.3181,3.05
+Sprig,DTC,Q4 2023,TikTok,0.8299,2.9
+Sprig,DTC,Q4 2023,YouTube,0.6476,4.15
+Sprig,DTC,Q4 2023,CTV,0.5418,1.82
+Golde,DTC,Q4 2023,Meta,0.7949,3.17
+Golde,DTC,Q4 2023,TikTok,0.4939,2.62
+Golde,DTC,Q4 2023,YouTube,0.4521,3.81
+Golde,DTC,Q4 2023,CTV,0.3583,1.82
+Graze,DTC,Q1 2024,Meta,0.9248,3.7
+Graze,DTC,Q1 2024,TikTok,0.6766,2.86
+Graze,DTC,Q1 2024,YouTube,0.479,3.73
+Graze,DTC,Q1 2024,CTV,0.4211,1.87
+Hatchful,DTC,Q1 2024,Meta,1.5356,3.21
+Hatchful,DTC,Q1 2024,TikTok,1.0478,2.85
+Hatchful,DTC,Q1 2024,YouTube,0.777,3.47
+Hatchful,DTC,Q1 2024,CTV,0.7221,1.84
+Kindling,DTC,Q1 2024,Meta,0.8504,3.56
+Kindling,DTC,Q1 2024,TikTok,0.5722,3.16
+Kindling,DTC,Q1 2024,YouTube,0.4829,3.86
+Kindling,DTC,Q1 2024,CTV,0.3965,1.68
+Sprig,DTC,Q1 2024,Meta,1.0367,3.69
+Sprig,DTC,Q1 2024,TikTok,0.7478,2.59
+Sprig,DTC,Q1 2024,YouTube,0.5322,3.94
+Sprig,DTC,Q1 2024,CTV,0.4879,1.67
+Golde,DTC,Q1 2024,Meta,0.7823,3.35
+Golde,DTC,Q1 2024,TikTok,0.5214,2.59
+Golde,DTC,Q1 2024,YouTube,0.4192,3.62
+Golde,DTC,Q1 2024,CTV,0.3607,1.83
+Graze,DTC,Q2 2024,Meta,0.6984,3.12
+Graze,DTC,Q2 2024,TikTok,0.5828,2.97
+Graze,DTC,Q2 2024,YouTube,0.4231,4.24
+Graze,DTC,Q2 2024,CTV,0.3202,2.07
+Hatchful,DTC,Q2 2024,Meta,1.1755,3.7
+Hatchful,DTC,Q2 2024,TikTok,0.8865,2.68
+Hatchful,DTC,Q2 2024,YouTube,0.7062,3.8
+Hatchful,DTC,Q2 2024,CTV,0.4878,2.13
+Kindling,DTC,Q2 2024,Meta,0.6024,3.29
+Kindling,DTC,Q2 2024,TikTok,0.468,2.7
+Kindling,DTC,Q2 2024,YouTube,0.3698,4.13
+Kindling,DTC,Q2 2024,CTV,0.246,1.82
+Sprig,DTC,Q2 2024,Meta,0.805,3.41
+Sprig,DTC,Q2 2024,TikTok,0.6674,3.1
+Sprig,DTC,Q2 2024,YouTube,0.4794,3.97
+Sprig,DTC,Q2 2024,CTV,0.3532,1.96
+Golde,DTC,Q2 2024,Meta,0.5622,3.41
+Golde,DTC,Q2 2024,TikTok,0.4221,2.71
+Golde,DTC,Q2 2024,YouTube,0.3153,3.67
+Golde,DTC,Q2 2024,CTV,0.2222,2.11
+Graze,DTC,Q3 2024,Meta,0.7495,3.82
+Graze,DTC,Q3 2024,TikTok,0.5603,3.11
+Graze,DTC,Q3 2024,YouTube,0.4751,3.98
+Graze,DTC,Q3 2024,CTV,0.2845,1.9
+Hatchful,DTC,Q3 2024,Meta,1.2577,3.84
+Hatchful,DTC,Q3 2024,TikTok,1.1036,2.67
+Hatchful,DTC,Q3 2024,YouTube,0.8094,3.68
+Hatchful,DTC,Q3 2024,CTV,0.5289,1.72
+Kindling,DTC,Q3 2024,Meta,0.7164,3.12
+Kindling,DTC,Q3 2024,TikTok,0.5319,3.24
+Kindling,DTC,Q3 2024,YouTube,0.4093,3.89
+Kindling,DTC,Q3 2024,CTV,0.2896,1.96
+Sprig,DTC,Q3 2024,Meta,0.7984,3.07
+Sprig,DTC,Q3 2024,TikTok,0.7104,2.87
+Sprig,DTC,Q3 2024,YouTube,0.4837,3.66
+Sprig,DTC,Q3 2024,CTV,0.3428,1.74
+Golde,DTC,Q3 2024,Meta,0.6349,3.7
+Golde,DTC,Q3 2024,TikTok,0.5453,3.25
+Golde,DTC,Q3 2024,YouTube,0.4119,3.51
+Golde,DTC,Q3 2024,CTV,0.257,1.95
+Graze,DTC,Q4 2024,Meta,0.9717,3.86
+Graze,DTC,Q4 2024,TikTok,0.8893,3.02
+Graze,DTC,Q4 2024,YouTube,0.6375,3.8
+Graze,DTC,Q4 2024,CTV,0.3555,1.9
+Hatchful,DTC,Q4 2024,Meta,1.5405,3.7
+Hatchful,DTC,Q4 2024,TikTok,1.5265,3.35
+Hatchful,DTC,Q4 2024,YouTube,1.1591,3.47
+Hatchful,DTC,Q4 2024,CTV,0.6141,1.81
+Kindling,DTC,Q4 2024,Meta,0.8842,3.48
+Kindling,DTC,Q4 2024,TikTok,0.9175,3.38
+Kindling,DTC,Q4 2024,YouTube,0.6179,3.48
+Kindling,DTC,Q4 2024,CTV,0.345,1.75
+Sprig,DTC,Q4 2024,Meta,1.0399,3.81
+Sprig,DTC,Q4 2024,TikTok,0.9726,3.13
+Sprig,DTC,Q4 2024,YouTube,0.6879,4.18
+Sprig,DTC,Q4 2024,CTV,0.4124,2.12
+Golde,DTC,Q4 2024,Meta,0.764,3.13
+Golde,DTC,Q4 2024,TikTok,0.7052,2.99
+Golde,DTC,Q4 2024,YouTube,0.5781,3.79
+Golde,DTC,Q4 2024,CTV,0.3192,1.97
+Launchpad,Creator Economy,Q1 2023,Meta,0.8058,2.5
+Launchpad,Creator Economy,Q1 2023,TikTok,1.1058,2.2
+Launchpad,Creator Economy,Q1 2023,YouTube,0.4924,3.06
+Launchpad,Creator Economy,Q1 2023,CTV,0.2612,1.53
+Clipsync,Creator Economy,Q1 2023,Meta,1.1397,2.71
+Clipsync,Creator Economy,Q1 2023,TikTok,1.4168,2.34
+Clipsync,Creator Economy,Q1 2023,YouTube,0.6675,3.13
+Clipsync,Creator Economy,Q1 2023,CTV,0.3418,1.58
+Stackr,Creator Economy,Q1 2023,Meta,0.759,2.7
+Stackr,Creator Economy,Q1 2023,TikTok,1.0008,2.37
+Stackr,Creator Economy,Q1 2023,YouTube,0.4449,3.3
+Stackr,Creator Economy,Q1 2023,CTV,0.2419,1.63
+Fanflow,Creator Economy,Q1 2023,Meta,0.5294,2.95
+Fanflow,Creator Economy,Q1 2023,TikTok,0.7052,2.29
+Fanflow,Creator Economy,Q1 2023,YouTube,0.3541,3.19
+Fanflow,Creator Economy,Q1 2023,CTV,0.1843,1.48
+Creatorly,Creator Economy,Q1 2023,Meta,0.9322,2.72
+Creatorly,Creator Economy,Q1 2023,TikTok,1.2303,2.36
+Creatorly,Creator Economy,Q1 2023,YouTube,0.5717,3.24
+Creatorly,Creator Economy,Q1 2023,CTV,0.2824,1.42
+Launchpad,Creator Economy,Q2 2023,Meta,0.5975,3.01
+Launchpad,Creator Economy,Q2 2023,TikTok,0.8386,2.18
+Launchpad,Creator Economy,Q2 2023,YouTube,0.4608,2.84
+Launchpad,Creator Economy,Q2 2023,CTV,0.1778,1.47
+Clipsync,Creator Economy,Q2 2023,Meta,0.8821,2.92
+Clipsync,Creator Economy,Q2 2023,TikTok,1.2924,2.22
+Clipsync,Creator Economy,Q2 2023,YouTube,0.6154,3.08
+Clipsync,Creator Economy,Q2 2023,CTV,0.2558,1.46
+Stackr,Creator Economy,Q2 2023,Meta,0.4943,2.79
+Stackr,Creator Economy,Q2 2023,TikTok,0.8047,2.16
+Stackr,Creator Economy,Q2 2023,YouTube,0.3901,3.31
+Stackr,Creator Economy,Q2 2023,CTV,0.1734,1.67
+Fanflow,Creator Economy,Q2 2023,Meta,0.3517,2.58
+Fanflow,Creator Economy,Q2 2023,TikTok,0.495,2.22
+Fanflow,Creator Economy,Q2 2023,YouTube,0.2513,3.02
+Fanflow,Creator Economy,Q2 2023,CTV,0.1043,1.64
+Creatorly,Creator Economy,Q2 2023,Meta,0.6999,2.51
+Creatorly,Creator Economy,Q2 2023,TikTok,1.0751,2.29
+Creatorly,Creator Economy,Q2 2023,YouTube,0.5323,2.9
+Creatorly,Creator Economy,Q2 2023,CTV,0.2409,1.71
+Launchpad,Creator Economy,Q3 2023,Meta,0.609,3.03
+Launchpad,Creator Economy,Q3 2023,TikTok,1.1055,2.5
+Launchpad,Creator Economy,Q3 2023,YouTube,0.5086,3.44
+Launchpad,Creator Economy,Q3 2023,CTV,0.1912,1.55
+Clipsync,Creator Economy,Q3 2023,Meta,0.7782,2.77
+Clipsync,Creator Economy,Q3 2023,TikTok,1.4436,2.38
+Clipsync,Creator Economy,Q3 2023,YouTube,0.6807,3.17
+Clipsync,Creator Economy,Q3 2023,CTV,0.2689,1.42
+Stackr,Creator Economy,Q3 2023,Meta,0.5246,3.02
+Stackr,Creator Economy,Q3 2023,TikTok,0.9326,2.66
+Stackr,Creator Economy,Q3 2023,YouTube,0.4292,2.99
+Stackr,Creator Economy,Q3 2023,CTV,0.1529,1.48
+Fanflow,Creator Economy,Q3 2023,Meta,0.415,2.68
+Fanflow,Creator Economy,Q3 2023,TikTok,0.6821,2.32
+Fanflow,Creator Economy,Q3 2023,YouTube,0.3012,2.9
+Fanflow,Creator Economy,Q3 2023,CTV,0.1129,1.74
+Creatorly,Creator Economy,Q3 2023,Meta,0.6811,2.91
+Creatorly,Creator Economy,Q3 2023,TikTok,1.0776,2.25
+Creatorly,Creator Economy,Q3 2023,YouTube,0.5485,2.96
+Creatorly,Creator Economy,Q3 2023,CTV,0.2118,1.43
+Launchpad,Creator Economy,Q4 2023,Meta,0.7285,2.64
+Launchpad,Creator Economy,Q4 2023,TikTok,1.3236,2.74
+Launchpad,Creator Economy,Q4 2023,YouTube,0.6185,3.12
+Launchpad,Creator Economy,Q4 2023,CTV,0.2016,1.49
+Clipsync,Creator Economy,Q4 2023,Meta,1.0528,2.74
+Clipsync,Creator Economy,Q4 2023,TikTok,2.0794,2.3
+Clipsync,Creator Economy,Q4 2023,YouTube,0.8652,3.22
+Clipsync,Creator Economy,Q4 2023,CTV,0.3163,1.41
+Stackr,Creator Economy,Q4 2023,Meta,0.6924,3.03
+Stackr,Creator Economy,Q4 2023,TikTok,1.2746,2.4
+Stackr,Creator Economy,Q4 2023,YouTube,0.6549,3.07
+Stackr,Creator Economy,Q4 2023,CTV,0.1926,1.47
+Fanflow,Creator Economy,Q4 2023,Meta,0.4424,3.06
+Fanflow,Creator Economy,Q4 2023,TikTok,0.8863,2.58
+Fanflow,Creator Economy,Q4 2023,YouTube,0.4343,3.1
+Fanflow,Creator Economy,Q4 2023,CTV,0.1277,1.75
+Creatorly,Creator Economy,Q4 2023,Meta,0.8947,2.99
+Creatorly,Creator Economy,Q4 2023,TikTok,1.6019,2.45
+Creatorly,Creator Economy,Q4 2023,YouTube,0.7613,2.93
+Creatorly,Creator Economy,Q4 2023,CTV,0.2515,1.5
+Launchpad,Creator Economy,Q1 2024,Meta,0.5906,3.06
+Launchpad,Creator Economy,Q1 2024,TikTok,1.2283,2.36
+Launchpad,Creator Economy,Q1 2024,YouTube,0.5396,2.93
+Launchpad,Creator Economy,Q1 2024,CTV,0.1619,1.57
+Clipsync,Creator Economy,Q1 2024,Meta,0.8892,2.78
+Clipsync,Creator Economy,Q1 2024,TikTok,1.802,2.29
+Clipsync,Creator Economy,Q1 2024,YouTube,0.8646,3.42
+Clipsync,Creator Economy,Q1 2024,CTV,0.2219,1.76
+Stackr,Creator Economy,Q1 2024,Meta,0.5644,2.66
+Stackr,Creator Economy,Q1 2024,TikTok,1.1461,2.71
+Stackr,Creator Economy,Q1 2024,YouTube,0.5235,3.3
+Stackr,Creator Economy,Q1 2024,CTV,0.1521,1.46
+Fanflow,Creator Economy,Q1 2024,Meta,0.3794,3.01
+Fanflow,Creator Economy,Q1 2024,TikTok,0.8056,2.72
+Fanflow,Creator Economy,Q1 2024,YouTube,0.3588,3.4
+Fanflow,Creator Economy,Q1 2024,CTV,0.1018,1.7
+Creatorly,Creator Economy,Q1 2024,Meta,0.6027,2.67
+Creatorly,Creator Economy,Q1 2024,TikTok,1.4478,2.5
+Creatorly,Creator Economy,Q1 2024,YouTube,0.6441,3.13
+Creatorly,Creator Economy,Q1 2024,CTV,0.1806,1.76
+Launchpad,Creator Economy,Q2 2024,Meta,0.4501,3.01
+Launchpad,Creator Economy,Q2 2024,TikTok,1.1363,2.33
+Launchpad,Creator Economy,Q2 2024,YouTube,0.5217,3.6
+Launchpad,Creator Economy,Q2 2024,CTV,0.1123,1.78
+Clipsync,Creator Economy,Q2 2024,Meta,0.6178,2.98
+Clipsync,Creator Economy,Q2 2024,TikTok,1.6342,2.82
+Clipsync,Creator Economy,Q2 2024,YouTube,0.6842,3.18
+Clipsync,Creator Economy,Q2 2024,CTV,0.166,1.54
+Stackr,Creator Economy,Q2 2024,Meta,0.3649,3.22
+Stackr,Creator Economy,Q2 2024,TikTok,1.0164,2.4
+Stackr,Creator Economy,Q2 2024,YouTube,0.4428,3.12
+Stackr,Creator Economy,Q2 2024,CTV,0.0941,1.68
+Fanflow,Creator Economy,Q2 2024,Meta,0.2321,2.69
+Fanflow,Creator Economy,Q2 2024,TikTok,0.6656,2.56
+Fanflow,Creator Economy,Q2 2024,YouTube,0.2857,2.9
+Fanflow,Creator Economy,Q2 2024,CTV,0.0608,1.76
+Creatorly,Creator Economy,Q2 2024,Meta,0.4778,3.19
+Creatorly,Creator Economy,Q2 2024,TikTok,1.1814,2.67
+Creatorly,Creator Economy,Q2 2024,YouTube,0.5387,3.53
+Creatorly,Creator Economy,Q2 2024,CTV,0.1254,1.77
+Launchpad,Creator Economy,Q3 2024,Meta,0.3735,3.11
+Launchpad,Creator Economy,Q3 2024,TikTok,1.0958,2.39
+Launchpad,Creator Economy,Q3 2024,YouTube,0.4437,3.64
+Launchpad,Creator Economy,Q3 2024,CTV,0.0851,1.69
+Clipsync,Creator Economy,Q3 2024,Meta,0.5231,2.9
+Clipsync,Creator Economy,Q3 2024,TikTok,1.5801,2.64
+Clipsync,Creator Economy,Q3 2024,YouTube,0.6377,3.59
+Clipsync,Creator Economy,Q3 2024,CTV,0.1208,1.58
+Stackr,Creator Economy,Q3 2024,Meta,0.356,3.25
+Stackr,Creator Economy,Q3 2024,TikTok,1.2098,2.81
+Stackr,Creator Economy,Q3 2024,YouTube,0.4676,3.02
+Stackr,Creator Economy,Q3 2024,CTV,0.0799,1.48
+Fanflow,Creator Economy,Q3 2024,Meta,0.2124,3.26
+Fanflow,Creator Economy,Q3 2024,TikTok,0.6492,2.33
+Fanflow,Creator Economy,Q3 2024,YouTube,0.3019,3.34
+Fanflow,Creator Economy,Q3 2024,CTV,0.0521,1.69
+Creatorly,Creator Economy,Q3 2024,Meta,0.4637,2.93
+Creatorly,Creator Economy,Q3 2024,TikTok,1.4314,2.52
+Creatorly,Creator Economy,Q3 2024,YouTube,0.5688,3.25
+Creatorly,Creator Economy,Q3 2024,CTV,0.0964,1.76
+Launchpad,Creator Economy,Q4 2024,Meta,0.4553,2.77
+Launchpad,Creator Economy,Q4 2024,TikTok,1.7864,2.47
+Launchpad,Creator Economy,Q4 2024,YouTube,0.7365,3.6
+Launchpad,Creator Economy,Q4 2024,CTV,0.0844,1.76
+Clipsync,Creator Economy,Q4 2024,Meta,0.6456,3.08
+Clipsync,Creator Economy,Q4 2024,TikTok,2.5323,2.45
+Clipsync,Creator Economy,Q4 2024,YouTube,1.0181,3.15
+Clipsync,Creator Economy,Q4 2024,CTV,0.127,1.71
+Stackr,Creator Economy,Q4 2024,Meta,0.4841,2.69
+Stackr,Creator Economy,Q4 2024,TikTok,1.7414,2.69
+Stackr,Creator Economy,Q4 2024,YouTube,0.7321,2.98
+Stackr,Creator Economy,Q4 2024,CTV,0.0886,1.62
+Fanflow,Creator Economy,Q4 2024,Meta,0.2738,2.91
+Fanflow,Creator Economy,Q4 2024,TikTok,1.0493,2.42
+Fanflow,Creator Economy,Q4 2024,YouTube,0.447,3.35
+Fanflow,Creator Economy,Q4 2024,CTV,0.0554,1.65
+Creatorly,Creator Economy,Q4 2024,Meta,0.5894,3.25
+Creatorly,Creator Economy,Q4 2024,TikTok,2.0629,2.6
+Creatorly,Creator Economy,Q4 2024,YouTube,0.882,3.51
+Creatorly,Creator Economy,Q4 2024,CTV,0.1022,1.66
